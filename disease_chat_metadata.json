@@ -1,0 +1,166 @@
+{
+  "dataset_path": "C:\\Users\\ra961\\Downloads\\Documents\\ML project Retrained\\Medical_dataset_v2.xlsx",
+  "target_column": "Disease",
+  "base_feature_columns": [
+    "Fecundity",
+    "Age",
+    "Gender",
+    "Blood_Pressure",
+    "Cholesterol_Level",
+    "Glucose_Level",
+    "BMI",
+    "Smoking_Habits",
+    "Family_History",
+    "Medical_Test_Results",
+    "SkinThickness"
+  ],
+  "all_feature_columns_after_engineering": [
+    "Fecundity",
+    "Age",
+    "Gender",
+    "Blood_Pressure",
+    "Cholesterol_Level",
+    "Glucose_Level",
+    "BMI",
+    "Smoking_Habits",
+    "Family_History",
+    "Medical_Test_Results",
+    "SkinThickness",
+    "BP_Risk_Index",
+    "Metabolic_Load_Ratio",
+    "Age_BMI_Interaction",
+    "Lifestyle_Genetic_Risk",
+    "Cardio_Stress_Score",
+    "Diabetes_Risk_Score",
+    "Hypertension_Risk_Score",
+    "HeartDisease_Risk_Score"
+  ],
+  "engineered_features": [
+    "BP_Risk_Index",
+    "Metabolic_Load_Ratio",
+    "Age_BMI_Interaction",
+    "Lifestyle_Genetic_Risk",
+    "Cardio_Stress_Score",
+    "Diabetes_Risk_Score",
+    "Hypertension_Risk_Score",
+    "HeartDisease_Risk_Score"
+  ],
+  "numeric_columns": [
+    "Fecundity",
+    "Age",
+    "Blood_Pressure",
+    "Cholesterol_Level",
+    "Glucose_Level",
+    "BMI",
+    "SkinThickness",
+    "BP_Risk_Index",
+    "Metabolic_Load_Ratio",
+    "Age_BMI_Interaction",
+    "Lifestyle_Genetic_Risk",
+    "Cardio_Stress_Score",
+    "Diabetes_Risk_Score",
+    "Hypertension_Risk_Score",
+    "HeartDisease_Risk_Score"
+  ],
+  "categorical_columns": [
+    "Gender",
+    "Smoking_Habits",
+    "Family_History",
+    "Medical_Test_Results"
+  ],
+  "leaderboard": [
+    {
+      "model": "HistGradientBoostingTuned",
+      "cv_best_f1_macro": 0.9885600736427158,
+      "accuracy": 0.983,
+      "precision_weighted": 0.9830223908437128,
+      "recall_weighted": 0.983,
+      "f1_weighted": 0.9829705746477783,
+      "f1_macro": 0.9822855057731503,
+      "best_params": {}
+    },
+    {
+      "model": "DecisionTree",
+      "cv_best_f1_macro": 0.9617460069260997,
+      "accuracy": 0.969,
+      "precision_weighted": 0.9693333838933242,
+      "recall_weighted": 0.969,
+      "f1_weighted": 0.9690408568450632,
+      "f1_macro": 0.9671212374032331,
+      "best_params": {
+        "model__max_depth": 12,
+        "model__min_samples_leaf": 4
+      }
+    },
+    {
+      "model": "RandomForest",
+      "cv_best_f1_macro": 0.9629966648267597,
+      "accuracy": 0.962,
+      "precision_weighted": 0.9623821941419043,
+      "recall_weighted": 0.962,
+      "f1_weighted": 0.9621287294126267,
+      "f1_macro": 0.9598175235315434,
+      "best_params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 300
+      }
+    },
+    {
+      "model": "ExtraTrees",
+      "cv_best_f1_macro": 0.9438217789726904,
+      "accuracy": 0.936,
+      "precision_weighted": 0.9374330832529608,
+      "recall_weighted": 0.936,
+      "f1_weighted": 0.936082957910486,
+      "f1_macro": 0.9336729910339225,
+      "best_params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 500
+      }
+    },
+    {
+      "model": "SVC",
+      "cv_best_f1_macro": 0.9305970085642272,
+      "accuracy": 0.925,
+      "precision_weighted": 0.9279654412563569,
+      "recall_weighted": 0.925,
+      "f1_weighted": 0.9252825793748868,
+      "f1_macro": 0.9228696927158402,
+      "best_params": {
+        "model__C": 5.0,
+        "model__gamma": "scale"
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "cv_best_f1_macro": 0.9134815685602042,
+      "accuracy": 0.911,
+      "precision_weighted": 0.9120889717602115,
+      "recall_weighted": 0.911,
+      "f1_weighted": 0.9111183910634859,
+      "f1_macro": 0.9097333540355544,
+      "best_params": {
+        "model__C": 5.0,
+        "model__solver": "lbfgs"
+      }
+    }
+  ],
+  "best_model": "HistGradientBoostingTuned",
+  "best_metrics": {
+    "accuracy": 0.983,
+    "precision_weighted": 0.9830223908437128,
+    "recall_weighted": 0.983,
+    "f1_weighted": 0.9829705746477783,
+    "f1_macro": 0.9822855057731503,
+    "cv_best_f1_macro": 0.9885600736427158
+  },
+  "label_classes": [
+    "Diabetes",
+    "Healthy",
+    "Heart Disease",
+    "Hypertension"
+  ],
+  "low_confidence_threshold": 0.9999990455828819
+}
